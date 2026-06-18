@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("HealoraNaturalSoapShop")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+9353a57e8c71525cac374e42001573d3ec0a66a4")]
 [assembly: System.Reflection.AssemblyProductAttribute("HealoraNaturalSoapShop")]
 [assembly: System.Reflection.AssemblyTitleAttribute("HealoraNaturalSoapShop")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
